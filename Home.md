@@ -13,4 +13,6 @@ Scripture Now is the only app designed to help you memorize Scripture by simply 
 
 
 ## Design Matters. A Lot. 
+A large problem I see with independently developed "Christian" software is a general lack of care for good design. These apps all have really great features and powerful tools, but the poor design turns me away from them, and if I get turned away, how many others? 
 
+One of the key goals with Scripture Now is to look beautiful and be simple to use. No one should have to dig through numerous screens and menus to get access to the features they want. And it should look as nice as it is to use, strictly following Google's design guidelines for Material Design to create the most visually appealing and intuitive user experience out there. 
