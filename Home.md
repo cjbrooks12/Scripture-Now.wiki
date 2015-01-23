@@ -1,10 +1,10 @@
 # Scripture Now!
-Memorizing Scripture has never been so beautiful
+###Memorizing Scripture has never been so beautiful
 
-App Motivation and Development Philosophy
+About
 
 How To Use
 
-How To Help
+Credit and Thanks
 
 Changelog 
